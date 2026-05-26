@@ -1,0 +1,8 @@
+# Environment / secrets
+.env
+.env.*
+
+# Private docs — do not share
+code_explainer.md
+HabitTracker_Copilot_Prompt.md
+*_Copilot_Prompt.md
